@@ -1,0 +1,28 @@
+.p1 {
+  text-align: center;
+}
+
+.p2 {
+  color: blue;
+}
+@media (max-width: 700px) {
+  .p2 {
+    text-align: center;
+  }
+}
+.example-div {
+  padding: 80px;
+  background: blue;
+}
+
+.classic-div {
+  background-color: red;
+}
+.classic-div h1 {
+  color: blue;
+}
+.classic-div p {
+  color: navy;
+}
+
+/*# sourceMappingURL=styles.css.map */

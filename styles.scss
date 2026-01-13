@@ -1,0 +1,35 @@
+$primary-color: blue; //variable example
+$secondary-color: red; //variable example
+
+
+@mixin text-center(){   //mixin example
+text-align: center;
+}
+
+.p1{
+    @include text-center; //calling mixin example
+}
+
+.p2{
+   color:$primary-color; //calling variable
+
+   @media(max-width:700px){
+      @include text-center;
+   }
+}
+
+.example-div{
+    padding: 40*2px; //mathmatical operator example
+    background:$primary-color;
+}
+
+.classic-div{  //nesting example
+background-color:$secondary-color;
+
+ h1{
+    color:$primary-color;
+ }
+    p{
+        color:navy;
+ }
+}
